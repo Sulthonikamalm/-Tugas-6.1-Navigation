@@ -40,7 +40,9 @@ Di `main.dart`, form input menggunakan `Form` dengan `GlobalKey<FormState>` untu
 
 ## Hasil Tampilan
 
-![Screenshot](screenshot.png)
+<img width="328" height="636" alt="Screenshot 2026-04-15 041057" src="https://github.com/user-attachments/assets/a380d9d0-828c-49fc-8723-4a197c3b8e63" />
+
+<img width="302" height="625" alt="Screenshot 2026-04-15 040701" src="https://github.com/user-attachments/assets/4455825c-d55f-464c-aa16-10f89ca78571" />
 
 ## Cara Jalankan
 
